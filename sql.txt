@@ -1,0 +1,88 @@
+CREATE TABLE employees (
+  emp_id int,
+  employee_name varchar(50),
+  department varchar(30),
+  salary int
+);
+
+INSERT INTO employees values (101,'Saran','IT',65000),
+(102,'Anitha','HR',45000),
+(103,'Karthik','Finance',55000),
+(104,'Sneha','IT',70000),
+(105,'Arjun','Marketing',48000),
+(106,'Sowmya','HR',52000),
+(107,'Varun','Finance',60000),
+(108,'Priya','IT',53000),
+(109,'Charan','Sales',42000),
+(110,'Sravya','Marketing',62000);
+
+SELECT * FROM employees;
+
+SELECT employee_name,salary
+FROM employees;
+
+SELECT *from employees
+where department='IT';
+
+SELECT*from employees
+where salary > 50000;
+
+SELECT*from employees
+where salary < 60000;
+
+SELECT *from employees
+where department='HR';
+
+SELECT *from employees
+where department='IT' and salary > 50000;
+
+SELECT *from employees
+where department='HR' or department='Finance';
+
+SELECT *from employees
+where department !='HR';
+
+SELECT*from employees
+order by salary asc;
+
+SELECT*from employees
+order by salary desc;
+
+SELECT*from employees
+order by employee_name;
+
+select distinct department
+from employees;
+
+SELECT*from employees
+where salary between 45000 and 60000;
+
+SELECT *from employees
+where department IN('IT','Finance','HR');
+
+SELECT *from employees
+where employee_name
+like 'S%';
+
+SELECT *from employees
+where employee_name
+like '%a';
+
+SELECT *from employees
+where employee_name
+like '%ar%';
+
+select count(*)
+from employees;
+
+select sum(salary)
+from employees;
+
+select avg(salary)
+from employees;
+
+select max(salary)
+from employees;
+
+select min(salary)
+from employees;
